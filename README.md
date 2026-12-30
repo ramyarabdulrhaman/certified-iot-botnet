@@ -44,3 +44,6 @@ python 08_device_tests.py         # comparison of detectors over the nine device
 
 ## Environment
 Python 3.12, Windows 11, Intel i9-9980HK, 16 GB RAM, NVIDIA RTX 2080 Max-Q (8 GB).
+
+## Licence
+The code is released under the MIT License (see `LICENSE`). The datasets keep their own licences.

@@ -1,0 +1,109 @@
+{
+ "Danmini_Doorbell": {
+  "benign": 49548,
+  "gafgyt_combo": 59718,
+  "gafgyt_junk": 29068,
+  "gafgyt_scan": 29849,
+  "gafgyt_tcp": 92141,
+  "gafgyt_udp": 105874,
+  "mirai_ack": 102195,
+  "mirai_scan": 107685,
+  "mirai_syn": 122573,
+  "mirai_udp": 237665,
+  "mirai_udpplain": 81982
+ },
+ "Ecobee_Thermostat": {
+  "benign": 13113,
+  "gafgyt_combo": 53012,
+  "gafgyt_junk": 30312,
+  "gafgyt_scan": 27494,
+  "gafgyt_tcp": 95021,
+  "gafgyt_udp": 104791,
+  "mirai_ack": 113285,
+  "mirai_scan": 43192,
+  "mirai_syn": 116807,
+  "mirai_udp": 151481,
+  "mirai_udpplain": 87368
+ },
+ "Ennio_Doorbell": {
+  "benign": 39100,
+  "gafgyt_combo": 53014,
+  "gafgyt_junk": 29797,
+  "gafgyt_scan": 28120,
+  "gafgyt_tcp": 101536,
+  "gafgyt_udp": 103933
+ },
+ "Philips_B120N10_Baby_Monitor": {
+  "benign": 175240,
+  "gafgyt_combo": 58152,
+  "gafgyt_junk": 28349,
+  "gafgyt_scan": 27859,
+  "gafgyt_tcp": 92581,
+  "gafgyt_udp": 105782,
+  "mirai_ack": 91123,
+  "mirai_scan": 103621,
+  "mirai_syn": 118128,
+  "mirai_udp": 217034,
+  "mirai_udpplain": 80808
+ },
+ "Provision_PT_737E_Security_Camera": {
+  "benign": 62154,
+  "gafgyt_combo": 61380,
+  "gafgyt_junk": 30898,
+  "gafgyt_scan": 29297,
+  "gafgyt_tcp": 104510,
+  "gafgyt_udp": 104011,
+  "mirai_ack": 60554,
+  "mirai_scan": 96781,
+  "mirai_syn": 65746,
+  "mirai_udp": 156248,
+  "mirai_udpplain": 56681
+ },
+ "Provision_PT_838_Security_Camera": {
+  "benign": 98514,
+  "gafgyt_combo": 57530,
+  "gafgyt_junk": 29068,
+  "gafgyt_scan": 28397,
+  "gafgyt_tcp": 89387,
+  "gafgyt_udp": 104658,
+  "mirai_ack": 57997,
+  "mirai_scan": 97096,
+  "mirai_syn": 61851,
+  "mirai_udp": 158608,
+  "mirai_udpplain": 53785
+ },
+ "Samsung_SNH_1011_N_Webcam": {
+  "benign": 52150,
+  "gafgyt_combo": 58669,
+  "gafgyt_junk": 28305,
+  "gafgyt_scan": 27698,
+  "gafgyt_tcp": 97783,
+  "gafgyt_udp": 110617
+ },
+ "SimpleHome_XCS7_1002_WHT_Security_Camera": {
+  "benign": 46585,
+  "gafgyt_combo": 54283,
+  "gafgyt_junk": 28579,
+  "gafgyt_scan": 27825,
+  "gafgyt_tcp": 88816,
+  "gafgyt_udp": 103720,
+  "mirai_ack": 111480,
+  "mirai_scan": 45930,
+  "mirai_syn": 125715,
+  "mirai_udp": 151879,
+  "mirai_udpplain": 78244
+ },
+ "SimpleHome_XCS7_1003_WHT_Security_Camera": {
+  "benign": 19528,
+  "gafgyt_combo": 59398,
+  "gafgyt_junk": 27413,
+  "gafgyt_scan": 28572,
+  "gafgyt_tcp": 98075,
+  "gafgyt_udp": 102980,
+  "mirai_ack": 107187,
+  "mirai_scan": 43674,
+  "mirai_syn": 122479,
+  "mirai_udp": 157084,
+  "mirai_udpplain": 84436
+ }
+}

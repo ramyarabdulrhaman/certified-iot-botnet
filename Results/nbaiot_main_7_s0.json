@@ -1,0 +1,2114 @@
+{
+ "device": "SimpleHome_XCS7_1002_WHT_Security_Camera",
+ "seed": 0,
+ "n_train": 282850,
+ "n_test_benign": 23293,
+ "n_test_attack": 100000,
+ "models": {
+  "XGB-Full": {
+   "auc": 0.9996958639934744,
+   "fpr": 0.002318293049413987,
+   "tpr": 0.99986,
+   "tpr_at_1pct_testfpr": 0.99997,
+   "tpr_by": {
+    "gafgyt_combo": 1.0,
+    "gafgyt_junk": 1.0,
+    "gafgyt_scan": 0.9993,
+    "gafgyt_tcp": 1.0,
+    "gafgyt_udp": 0.9998,
+    "mirai_ack": 0.9999,
+    "mirai_scan": 0.9996,
+    "mirai_syn": 1.0,
+    "mirai_udp": 1.0,
+    "mirai_udpplain": 1.0
+   },
+   "fit_s": 18.22829818725586,
+   "bytes": 232572,
+   "n_eval": 1500,
+   "n_eval_detected": 1500,
+   "evasion_other": 0.20733333333333334,
+   "tpr_attacked_other": 0.7926666666666666,
+   "min_delta_other": -5.549148082733154,
+   "evasion_other_by_cover": {
+    "cbr 1000pps 1514B": 0.0,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.0,
+    "cbr 100pps 590B": 0.0,
+    "cbr 100pps 60B": 0.0,
+    "cbr 10pps 1514B": 0.0006666666666666666,
+    "cbr 10pps 590B": 0.0006666666666666666,
+    "cbr 10pps 60B": 0.0,
+    "cbr 1pps 1514B": 0.0013333333333333333,
+    "cbr 1pps 590B": 0.004666666666666667,
+    "cbr 1pps 60B": 0.2,
+    "replay x1": 0.204,
+    "replay x16": 0.206,
+    "replay x4": 0.204
+   },
+   "evasion_other_by_attack": {
+    "gafgyt_combo": [
+     0,
+     150
+    ],
+    "gafgyt_junk": [
+     1,
+     150
+    ],
+    "gafgyt_scan": [
+     1,
+     150
+    ],
+    "gafgyt_tcp": [
+     150,
+     150
+    ],
+    "gafgyt_udp": [
+     150,
+     150
+    ],
+    "mirai_ack": [
+     0,
+     150
+    ],
+    "mirai_scan": [
+     9,
+     150
+    ],
+    "mirai_syn": [
+     0,
+     150
+    ],
+    "mirai_udp": [
+     0,
+     150
+    ],
+    "mirai_udpplain": [
+     0,
+     150
+    ]
+   },
+   "evasion_same": 0.21,
+   "tpr_attacked_same": 0.79,
+   "min_delta_same": -7.980975151062012,
+   "evasion_same_by_cover": {
+    "cbr 1000pps 1514B": 0.0,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.0,
+    "cbr 100pps 590B": 0.0,
+    "cbr 100pps 60B": 0.0,
+    "cbr 10pps 1514B": 0.0006666666666666666,
+    "cbr 10pps 590B": 0.004,
+    "cbr 10pps 60B": 0.0,
+    "cbr 1pps 1514B": 0.008666666666666666,
+    "cbr 1pps 590B": 0.01,
+    "cbr 1pps 60B": 0.0,
+    "replay x1": 0.20866666666666667,
+    "replay x16": 0.20933333333333334,
+    "replay x4": 0.20866666666666667
+   },
+   "evasion_same_by_attack": {
+    "gafgyt_combo": [
+     0,
+     150
+    ],
+    "gafgyt_junk": [
+     2,
+     150
+    ],
+    "gafgyt_scan": [
+     1,
+     150
+    ],
+    "gafgyt_tcp": [
+     150,
+     150
+    ],
+    "gafgyt_udp": [
+     150,
+     150
+    ],
+    "mirai_ack": [
+     0,
+     150
+    ],
+    "mirai_scan": [
+     12,
+     150
+    ],
+    "mirai_syn": [
+     0,
+     150
+    ],
+    "mirai_udp": [
+     0,
+     150
+    ],
+    "mirai_udpplain": [
+     0,
+     150
+    ]
+   },
+   "evasion_socket": 0.31133333333333335,
+   "tpr_attacked_socket": 0.6886666666666666,
+   "min_delta_socket": -12.923766136169434,
+   "evasion_socket_by_cover": {
+    "cbr 1000pps 1514B": 0.0,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.0,
+    "cbr 100pps 590B": 0.0,
+    "cbr 100pps 60B": 0.0,
+    "cbr 10pps 1514B": 0.25533333333333336,
+    "cbr 10pps 590B": 0.27066666666666667,
+    "cbr 10pps 60B": 0.0013333333333333333,
+    "cbr 1pps 1514B": 0.30133333333333334,
+    "cbr 1pps 590B": 0.252,
+    "cbr 1pps 60B": 0.006,
+    "replay x1": 0.26266666666666666,
+    "replay x16": 0.2633333333333333,
+    "replay x4": 0.25466666666666665
+   },
+   "evasion_socket_by_attack": {
+    "gafgyt_combo": [
+     2,
+     150
+    ],
+    "gafgyt_junk": [
+     27,
+     150
+    ],
+    "gafgyt_scan": [
+     76,
+     150
+    ],
+    "gafgyt_tcp": [
+     150,
+     150
+    ],
+    "gafgyt_udp": [
+     150,
+     150
+    ],
+    "mirai_ack": [
+     0,
+     150
+    ],
+    "mirai_scan": [
+     54,
+     150
+    ],
+    "mirai_syn": [
+     1,
+     150
+    ],
+    "mirai_udp": [
+     4,
+     150
+    ],
+    "mirai_udpplain": [
+     3,
+     150
+    ]
+   },
+   "latency_ms_row": 0.839996337890625
+  },
+  "XGB-Channel": {
+   "auc": 0.9994973867685572,
+   "fpr": 0.0022753616966470613,
+   "tpr": 0.97922,
+   "tpr_at_1pct_testfpr": 0.99852,
+   "tpr_by": {
+    "gafgyt_combo": 0.9969,
+    "gafgyt_junk": 0.9971,
+    "gafgyt_scan": 0.8055,
+    "gafgyt_tcp": 0.9999,
+    "gafgyt_udp": 0.9995,
+    "mirai_ack": 0.9991,
+    "mirai_scan": 0.9979,
+    "mirai_syn": 0.9985,
+    "mirai_udp": 0.9994,
+    "mirai_udpplain": 0.9984
+   },
+   "fit_s": 13.122790336608887,
+   "bytes": 907320,
+   "n_eval": 1500,
+   "n_eval_detected": 1465,
+   "evasion_other": 0.0,
+   "tpr_attacked_other": 0.9766666666666667,
+   "min_delta_other": 0.0,
+   "evasion_other_by_cover": {
+    "cbr 1000pps 1514B": 0.0,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.0,
+    "cbr 100pps 590B": 0.0,
+    "cbr 100pps 60B": 0.0,
+    "cbr 10pps 1514B": 0.0,
+    "cbr 10pps 590B": 0.0,
+    "cbr 10pps 60B": 0.0,
+    "cbr 1pps 1514B": 0.0,
+    "cbr 1pps 590B": 0.0,
+    "cbr 1pps 60B": 0.0,
+    "replay x1": 0.0,
+    "replay x16": 0.0,
+    "replay x4": 0.0
+   },
+   "evasion_other_by_attack": {
+    "gafgyt_combo": [
+     0,
+     148
+    ],
+    "gafgyt_junk": [
+     0,
+     149
+    ],
+    "gafgyt_scan": [
+     0,
+     121
+    ],
+    "gafgyt_tcp": [
+     0,
+     150
+    ],
+    "gafgyt_udp": [
+     0,
+     150
+    ],
+    "mirai_ack": [
+     0,
+     148
+    ],
+    "mirai_scan": [
+     0,
+     149
+    ],
+    "mirai_syn": [
+     0,
+     150
+    ],
+    "mirai_udp": [
+     0,
+     150
+    ],
+    "mirai_udpplain": [
+     0,
+     150
+    ]
+   },
+   "evasion_same": 0.5358361774744027,
+   "tpr_attacked_same": 0.4533333333333333,
+   "min_delta_same": -13.659279823303223,
+   "evasion_same_by_cover": {
+    "cbr 1000pps 1514B": 0.0,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.020477815699658702,
+    "cbr 100pps 590B": 0.010238907849829351,
+    "cbr 100pps 60B": 0.0,
+    "cbr 10pps 1514B": 0.5119453924914675,
+    "cbr 10pps 590B": 0.47440273037542663,
+    "cbr 10pps 60B": 0.40273037542662116,
+    "cbr 1pps 1514B": 0.4778156996587031,
+    "cbr 1pps 590B": 0.48600682593856653,
+    "cbr 1pps 60B": 0.40273037542662116,
+    "replay x1": 0.48600682593856653,
+    "replay x16": 0.48600682593856653,
+    "replay x4": 0.48600682593856653
+   },
+   "evasion_same_by_attack": {
+    "gafgyt_combo": [
+     9,
+     148
+    ],
+    "gafgyt_junk": [
+     38,
+     149
+    ],
+    "gafgyt_scan": [
+     121,
+     121
+    ],
+    "gafgyt_tcp": [
+     150,
+     150
+    ],
+    "gafgyt_udp": [
+     150,
+     150
+    ],
+    "mirai_ack": [
+     27,
+     148
+    ],
+    "mirai_scan": [
+     149,
+     149
+    ],
+    "mirai_syn": [
+     44,
+     150
+    ],
+    "mirai_udp": [
+     35,
+     150
+    ],
+    "mirai_udpplain": [
+     62,
+     150
+    ]
+   },
+   "evasion_socket": 0.9488054607508533,
+   "tpr_attacked_socket": 0.05,
+   "min_delta_socket": -19.220447540283203,
+   "evasion_socket_by_cover": {
+    "cbr 1000pps 1514B": 0.032764505119453925,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.8689419795221843,
+    "cbr 100pps 590B": 0.0020477815699658703,
+    "cbr 100pps 60B": 0.4068259385665529,
+    "cbr 10pps 1514B": 0.7501706484641638,
+    "cbr 10pps 590B": 0.5836177474402731,
+    "cbr 10pps 60B": 0.5815699658703072,
+    "cbr 1pps 1514B": 0.6225255972696245,
+    "cbr 1pps 590B": 0.5938566552901023,
+    "cbr 1pps 60B": 0.5972696245733788,
+    "replay x1": 0.6238907849829352,
+    "replay x16": 0.6225255972696245,
+    "replay x4": 0.6232081911262799
+   },
+   "evasion_socket_by_attack": {
+    "gafgyt_combo": [
+     127,
+     148
+    ],
+    "gafgyt_junk": [
+     149,
+     149
+    ],
+    "gafgyt_scan": [
+     121,
+     121
+    ],
+    "gafgyt_tcp": [
+     150,
+     150
+    ],
+    "gafgyt_udp": [
+     150,
+     150
+    ],
+    "mirai_ack": [
+     127,
+     148
+    ],
+    "mirai_scan": [
+     149,
+     149
+    ],
+    "mirai_syn": [
+     150,
+     150
+    ],
+    "mirai_udp": [
+     117,
+     150
+    ],
+    "mirai_udpplain": [
+     150,
+     150
+    ]
+   },
+   "latency_ms_row": 0.516197681427002
+  },
+  "XGB-AdvTrain": {
+   "auc": 0.999541118791053,
+   "fpr": 0.002962263340917872,
+   "tpr": 0.99938,
+   "tpr_at_1pct_testfpr": 0.99944,
+   "tpr_by": {
+    "gafgyt_combo": 1.0,
+    "gafgyt_junk": 0.9993,
+    "gafgyt_scan": 0.9961,
+    "gafgyt_tcp": 1.0,
+    "gafgyt_udp": 0.9992,
+    "mirai_ack": 0.9999,
+    "mirai_scan": 0.9994,
+    "mirai_syn": 1.0,
+    "mirai_udp": 1.0,
+    "mirai_udpplain": 0.9999
+   },
+   "fit_s": 48.21426463127136,
+   "bytes": 536221,
+   "n_eval": 1500,
+   "n_eval_detected": 1499,
+   "evasion_other": 0.200133422281521,
+   "tpr_attacked_other": 0.7993333333333333,
+   "min_delta_other": -3.6823086738586426,
+   "evasion_other_by_cover": {
+    "cbr 1000pps 1514B": 0.0,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.0,
+    "cbr 100pps 590B": 0.0,
+    "cbr 100pps 60B": 0.0,
+    "cbr 10pps 1514B": 0.0,
+    "cbr 10pps 590B": 0.0,
+    "cbr 10pps 60B": 0.0,
+    "cbr 1pps 1514B": 0.0,
+    "cbr 1pps 590B": 0.0,
+    "cbr 1pps 60B": 0.0,
+    "replay x1": 0.200133422281521,
+    "replay x16": 0.0,
+    "replay x4": 0.200133422281521
+   },
+   "evasion_other_by_attack": {
+    "gafgyt_combo": [
+     0,
+     150
+    ],
+    "gafgyt_junk": [
+     0,
+     150
+    ],
+    "gafgyt_scan": [
+     0,
+     149
+    ],
+    "gafgyt_tcp": [
+     150,
+     150
+    ],
+    "gafgyt_udp": [
+     150,
+     150
+    ],
+    "mirai_ack": [
+     0,
+     150
+    ],
+    "mirai_scan": [
+     0,
+     150
+    ],
+    "mirai_syn": [
+     0,
+     150
+    ],
+    "mirai_udp": [
+     0,
+     150
+    ],
+    "mirai_udpplain": [
+     0,
+     150
+    ]
+   },
+   "evasion_same": 0.2008005336891261,
+   "tpr_attacked_same": 0.7986666666666666,
+   "min_delta_same": -4.2571702003479,
+   "evasion_same_by_cover": {
+    "cbr 1000pps 1514B": 0.0,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.0,
+    "cbr 100pps 590B": 0.0,
+    "cbr 100pps 60B": 0.0,
+    "cbr 10pps 1514B": 0.0,
+    "cbr 10pps 590B": 0.0,
+    "cbr 10pps 60B": 0.0,
+    "cbr 1pps 1514B": 0.00066711140760507,
+    "cbr 1pps 590B": 0.0,
+    "cbr 1pps 60B": 0.0,
+    "replay x1": 0.200133422281521,
+    "replay x16": 0.0,
+    "replay x4": 0.200133422281521
+   },
+   "evasion_same_by_attack": {
+    "gafgyt_combo": [
+     0,
+     150
+    ],
+    "gafgyt_junk": [
+     1,
+     150
+    ],
+    "gafgyt_scan": [
+     0,
+     149
+    ],
+    "gafgyt_tcp": [
+     150,
+     150
+    ],
+    "gafgyt_udp": [
+     150,
+     150
+    ],
+    "mirai_ack": [
+     0,
+     150
+    ],
+    "mirai_scan": [
+     0,
+     150
+    ],
+    "mirai_syn": [
+     0,
+     150
+    ],
+    "mirai_udp": [
+     0,
+     150
+    ],
+    "mirai_udpplain": [
+     0,
+     150
+    ]
+   },
+   "evasion_socket": 0.3842561707805203,
+   "tpr_attacked_socket": 0.6153333333333333,
+   "min_delta_socket": -13.361282348632812,
+   "evasion_socket_by_cover": {
+    "cbr 1000pps 1514B": 0.0,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.0,
+    "cbr 100pps 590B": 0.0,
+    "cbr 100pps 60B": 0.0,
+    "cbr 10pps 1514B": 0.061374249499666446,
+    "cbr 10pps 590B": 0.07271514342895263,
+    "cbr 10pps 60B": 0.0,
+    "cbr 1pps 1514B": 0.38225483655770515,
+    "cbr 1pps 590B": 0.37158105403602404,
+    "cbr 1pps 60B": 0.00533689126084056,
+    "replay x1": 0.3722481654436291,
+    "replay x16": 0.3455637091394263,
+    "replay x4": 0.3709139426284189
+   },
+   "evasion_socket_by_attack": {
+    "gafgyt_combo": [
+     8,
+     150
+    ],
+    "gafgyt_junk": [
+     41,
+     150
+    ],
+    "gafgyt_scan": [
+     149,
+     149
+    ],
+    "gafgyt_tcp": [
+     150,
+     150
+    ],
+    "gafgyt_udp": [
+     150,
+     150
+    ],
+    "mirai_ack": [
+     0,
+     150
+    ],
+    "mirai_scan": [
+     69,
+     150
+    ],
+    "mirai_syn": [
+     2,
+     150
+    ],
+    "mirai_udp": [
+     4,
+     150
+    ],
+    "mirai_udpplain": [
+     3,
+     150
+    ]
+   },
+   "latency_ms_row": 0.6790328025817871
+  },
+  "MLP-Full": {
+   "auc": 0.9999753853088912,
+   "fpr": 0.04542137122740737,
+   "tpr": 0.99992,
+   "tpr_at_1pct_testfpr": 0.99935,
+   "tpr_by": {
+    "gafgyt_combo": 1.0,
+    "gafgyt_junk": 1.0,
+    "gafgyt_scan": 0.9996,
+    "gafgyt_tcp": 0.9999,
+    "gafgyt_udp": 0.9997,
+    "mirai_ack": 1.0,
+    "mirai_scan": 1.0,
+    "mirai_syn": 1.0,
+    "mirai_udp": 1.0,
+    "mirai_udpplain": 1.0
+   },
+   "fit_s": 2.873886823654175,
+   "bytes": 38148,
+   "n_eval": 1500,
+   "n_eval_detected": 1500,
+   "evasion_other": 0.204,
+   "tpr_attacked_other": 0.796,
+   "min_delta_other": -14.45040225982666,
+   "evasion_other_by_cover": {
+    "cbr 1000pps 1514B": 0.0,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.0,
+    "cbr 100pps 590B": 0.0,
+    "cbr 100pps 60B": 0.0,
+    "cbr 10pps 1514B": 0.0,
+    "cbr 10pps 590B": 0.0006666666666666666,
+    "cbr 10pps 60B": 0.0,
+    "cbr 1pps 1514B": 0.0,
+    "cbr 1pps 590B": 0.0033333333333333335,
+    "cbr 1pps 60B": 0.0,
+    "replay x1": 0.2,
+    "replay x16": 0.20066666666666666,
+    "replay x4": 0.2
+   },
+   "evasion_other_by_attack": {
+    "gafgyt_combo": [
+     0,
+     150
+    ],
+    "gafgyt_junk": [
+     0,
+     150
+    ],
+    "gafgyt_scan": [
+     1,
+     150
+    ],
+    "gafgyt_tcp": [
+     150,
+     150
+    ],
+    "gafgyt_udp": [
+     150,
+     150
+    ],
+    "mirai_ack": [
+     0,
+     150
+    ],
+    "mirai_scan": [
+     5,
+     150
+    ],
+    "mirai_syn": [
+     0,
+     150
+    ],
+    "mirai_udp": [
+     0,
+     150
+    ],
+    "mirai_udpplain": [
+     0,
+     150
+    ]
+   },
+   "evasion_same": 0.21066666666666667,
+   "tpr_attacked_same": 0.7893333333333333,
+   "min_delta_same": -16.540311813354492,
+   "evasion_same_by_cover": {
+    "cbr 1000pps 1514B": 0.0,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.0,
+    "cbr 100pps 590B": 0.0,
+    "cbr 100pps 60B": 0.0,
+    "cbr 10pps 1514B": 0.2,
+    "cbr 10pps 590B": 0.0,
+    "cbr 10pps 60B": 0.0,
+    "cbr 1pps 1514B": 0.21066666666666667,
+    "cbr 1pps 590B": 0.204,
+    "cbr 1pps 60B": 0.0,
+    "replay x1": 0.20133333333333334,
+    "replay x16": 0.204,
+    "replay x4": 0.20333333333333334
+   },
+   "evasion_same_by_attack": {
+    "gafgyt_combo": [
+     0,
+     150
+    ],
+    "gafgyt_junk": [
+     0,
+     150
+    ],
+    "gafgyt_scan": [
+     5,
+     150
+    ],
+    "gafgyt_tcp": [
+     150,
+     150
+    ],
+    "gafgyt_udp": [
+     150,
+     150
+    ],
+    "mirai_ack": [
+     0,
+     150
+    ],
+    "mirai_scan": [
+     11,
+     150
+    ],
+    "mirai_syn": [
+     0,
+     150
+    ],
+    "mirai_udp": [
+     0,
+     150
+    ],
+    "mirai_udpplain": [
+     0,
+     150
+    ]
+   },
+   "evasion_socket": 1.0,
+   "tpr_attacked_socket": 0.0,
+   "min_delta_socket": -36.23199462890625,
+   "evasion_socket_by_cover": {
+    "cbr 1000pps 1514B": 0.07133333333333333,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.5446666666666666,
+    "cbr 100pps 590B": 0.0,
+    "cbr 100pps 60B": 0.034,
+    "cbr 10pps 1514B": 0.9286666666666666,
+    "cbr 10pps 590B": 0.32466666666666666,
+    "cbr 10pps 60B": 0.006666666666666667,
+    "cbr 1pps 1514B": 0.672,
+    "cbr 1pps 590B": 0.312,
+    "cbr 1pps 60B": 0.006666666666666667,
+    "replay x1": 0.29333333333333333,
+    "replay x16": 0.21866666666666668,
+    "replay x4": 0.27666666666666667
+   },
+   "evasion_socket_by_attack": {
+    "gafgyt_combo": [
+     150,
+     150
+    ],
+    "gafgyt_junk": [
+     150,
+     150
+    ],
+    "gafgyt_scan": [
+     150,
+     150
+    ],
+    "gafgyt_tcp": [
+     150,
+     150
+    ],
+    "gafgyt_udp": [
+     150,
+     150
+    ],
+    "mirai_ack": [
+     150,
+     150
+    ],
+    "mirai_scan": [
+     150,
+     150
+    ],
+    "mirai_syn": [
+     150,
+     150
+    ],
+    "mirai_udp": [
+     150,
+     150
+    ],
+    "mirai_udpplain": [
+     150,
+     150
+    ]
+   },
+   "latency_ms_row": 0.330655574798584
+  },
+  "XGB-Additive": {
+   "auc": 0.9985497452024213,
+   "fpr": 0.007298329970377366,
+   "tpr": 0.99087,
+   "tpr_at_1pct_testfpr": 0.99242,
+   "tpr_by": {
+    "gafgyt_combo": 0.9868,
+    "gafgyt_junk": 0.9242,
+    "gafgyt_scan": 0.9999,
+    "gafgyt_tcp": 0.9998,
+    "gafgyt_udp": 0.9995,
+    "mirai_ack": 1.0,
+    "mirai_scan": 0.9988,
+    "mirai_syn": 1.0,
+    "mirai_udp": 1.0,
+    "mirai_udpplain": 0.9997
+   },
+   "fit_s": 9.692612171173096,
+   "bytes": 481652,
+   "n_eval": 1500,
+   "n_eval_detected": 1487,
+   "evasion_other": 0.2051109616677875,
+   "tpr_attacked_other": 0.788,
+   "min_delta_other": -8.484224319458008,
+   "evasion_other_by_cover": {
+    "cbr 1000pps 1514B": 0.0,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.0,
+    "cbr 100pps 590B": 0.0,
+    "cbr 100pps 60B": 0.0,
+    "cbr 10pps 1514B": 0.0,
+    "cbr 10pps 590B": 0.0,
+    "cbr 10pps 60B": 0.0,
+    "cbr 1pps 1514B": 0.0,
+    "cbr 1pps 590B": 0.0,
+    "cbr 1pps 60B": 0.20443846671149965,
+    "replay x1": 0.20443846671149965,
+    "replay x16": 0.20242098184263618,
+    "replay x4": 0.20443846671149965
+   },
+   "evasion_other_by_attack": {
+    "gafgyt_combo": [
+     0,
+     150
+    ],
+    "gafgyt_junk": [
+     4,
+     137
+    ],
+    "gafgyt_scan": [
+     0,
+     150
+    ],
+    "gafgyt_tcp": [
+     150,
+     150
+    ],
+    "gafgyt_udp": [
+     150,
+     150
+    ],
+    "mirai_ack": [
+     0,
+     150
+    ],
+    "mirai_scan": [
+     1,
+     150
+    ],
+    "mirai_syn": [
+     0,
+     150
+    ],
+    "mirai_udp": [
+     0,
+     150
+    ],
+    "mirai_udpplain": [
+     0,
+     150
+    ]
+   },
+   "evasion_same": 0.2051109616677875,
+   "tpr_attacked_same": 0.788,
+   "min_delta_same": -8.278984069824219,
+   "evasion_same_by_cover": {
+    "cbr 1000pps 1514B": 0.0,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.0,
+    "cbr 100pps 590B": 0.0,
+    "cbr 100pps 60B": 0.0,
+    "cbr 10pps 1514B": 0.0,
+    "cbr 10pps 590B": 0.0,
+    "cbr 10pps 60B": 0.20376597175521183,
+    "cbr 1pps 1514B": 0.20174848688634836,
+    "cbr 1pps 590B": 0.20443846671149965,
+    "cbr 1pps 60B": 0.20242098184263618,
+    "replay x1": 0.20242098184263618,
+    "replay x16": 0.20443846671149965,
+    "replay x4": 0.2051109616677875
+   },
+   "evasion_same_by_attack": {
+    "gafgyt_combo": [
+     0,
+     150
+    ],
+    "gafgyt_junk": [
+     0,
+     137
+    ],
+    "gafgyt_scan": [
+     0,
+     150
+    ],
+    "gafgyt_tcp": [
+     150,
+     150
+    ],
+    "gafgyt_udp": [
+     150,
+     150
+    ],
+    "mirai_ack": [
+     0,
+     150
+    ],
+    "mirai_scan": [
+     5,
+     150
+    ],
+    "mirai_syn": [
+     0,
+     150
+    ],
+    "mirai_udp": [
+     0,
+     150
+    ],
+    "mirai_udpplain": [
+     0,
+     150
+    ]
+   },
+   "evasion_socket": 0.20712844653665097,
+   "tpr_attacked_socket": 0.786,
+   "min_delta_socket": -8.564444541931152,
+   "evasion_socket_by_cover": {
+    "cbr 1000pps 1514B": 0.0,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.0,
+    "cbr 100pps 590B": 0.0,
+    "cbr 100pps 60B": 0.0,
+    "cbr 10pps 1514B": 0.0,
+    "cbr 10pps 590B": 0.0,
+    "cbr 10pps 60B": 0.20443846671149965,
+    "cbr 1pps 1514B": 0.20242098184263618,
+    "cbr 1pps 590B": 0.20376597175521183,
+    "cbr 1pps 60B": 0.203093476798924,
+    "replay x1": 0.2051109616677875,
+    "replay x16": 0.20712844653665097,
+    "replay x4": 0.20645595158036315
+   },
+   "evasion_socket_by_attack": {
+    "gafgyt_combo": [
+     1,
+     150
+    ],
+    "gafgyt_junk": [
+     3,
+     137
+    ],
+    "gafgyt_scan": [
+     0,
+     150
+    ],
+    "gafgyt_tcp": [
+     150,
+     150
+    ],
+    "gafgyt_udp": [
+     150,
+     150
+    ],
+    "mirai_ack": [
+     0,
+     150
+    ],
+    "mirai_scan": [
+     4,
+     150
+    ],
+    "mirai_syn": [
+     0,
+     150
+    ],
+    "mirai_udp": [
+     0,
+     150
+    ],
+    "mirai_udpplain": [
+     0,
+     150
+    ]
+   },
+   "latency_ms_row": 0.9006071090698242
+  },
+  "MonoXGB": {
+   "auc": 0.8940322644142017,
+   "fpr": 0.055252651011033355,
+   "tpr": 0.79939,
+   "tpr_at_1pct_testfpr": 0.79804,
+   "tpr_by": {
+    "gafgyt_combo": 1.0,
+    "gafgyt_junk": 0.9994,
+    "gafgyt_scan": 0.9993,
+    "gafgyt_tcp": 0.0,
+    "gafgyt_udp": 0.0,
+    "mirai_ack": 0.9999,
+    "mirai_scan": 0.9959,
+    "mirai_syn": 0.9999,
+    "mirai_udp": 0.9998,
+    "mirai_udpplain": 0.9997
+   },
+   "fit_s": 4.668258905410767,
+   "bytes": 177878,
+   "n_eval": 1500,
+   "n_eval_detected": 1200,
+   "evasion_other": 0.0,
+   "tpr_attacked_other": 0.8,
+   "min_delta_other": 0.0,
+   "evasion_other_by_cover": {
+    "cbr 1000pps 1514B": 0.0,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.0,
+    "cbr 100pps 590B": 0.0,
+    "cbr 100pps 60B": 0.0,
+    "cbr 10pps 1514B": 0.0,
+    "cbr 10pps 590B": 0.0,
+    "cbr 10pps 60B": 0.0,
+    "cbr 1pps 1514B": 0.0,
+    "cbr 1pps 590B": 0.0,
+    "cbr 1pps 60B": 0.0,
+    "replay x1": 0.0,
+    "replay x16": 0.0,
+    "replay x4": 0.0
+   },
+   "evasion_other_by_attack": {
+    "gafgyt_combo": [
+     0,
+     150
+    ],
+    "gafgyt_junk": [
+     0,
+     150
+    ],
+    "gafgyt_scan": [
+     0,
+     150
+    ],
+    "gafgyt_tcp": [
+     0,
+     0
+    ],
+    "gafgyt_udp": [
+     0,
+     0
+    ],
+    "mirai_ack": [
+     0,
+     150
+    ],
+    "mirai_scan": [
+     0,
+     150
+    ],
+    "mirai_syn": [
+     0,
+     150
+    ],
+    "mirai_udp": [
+     0,
+     150
+    ],
+    "mirai_udpplain": [
+     0,
+     150
+    ]
+   },
+   "evasion_same": 0.0,
+   "tpr_attacked_same": 0.8,
+   "min_delta_same": 0.0,
+   "evasion_same_by_cover": {
+    "cbr 1000pps 1514B": 0.0,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.0,
+    "cbr 100pps 590B": 0.0,
+    "cbr 100pps 60B": 0.0,
+    "cbr 10pps 1514B": 0.0,
+    "cbr 10pps 590B": 0.0,
+    "cbr 10pps 60B": 0.0,
+    "cbr 1pps 1514B": 0.0,
+    "cbr 1pps 590B": 0.0,
+    "cbr 1pps 60B": 0.0,
+    "replay x1": 0.0,
+    "replay x16": 0.0,
+    "replay x4": 0.0
+   },
+   "evasion_same_by_attack": {
+    "gafgyt_combo": [
+     0,
+     150
+    ],
+    "gafgyt_junk": [
+     0,
+     150
+    ],
+    "gafgyt_scan": [
+     0,
+     150
+    ],
+    "gafgyt_tcp": [
+     0,
+     0
+    ],
+    "gafgyt_udp": [
+     0,
+     0
+    ],
+    "mirai_ack": [
+     0,
+     150
+    ],
+    "mirai_scan": [
+     0,
+     150
+    ],
+    "mirai_syn": [
+     0,
+     150
+    ],
+    "mirai_udp": [
+     0,
+     150
+    ],
+    "mirai_udpplain": [
+     0,
+     150
+    ]
+   },
+   "evasion_socket": 0.0,
+   "tpr_attacked_socket": 0.8,
+   "min_delta_socket": 0.0,
+   "evasion_socket_by_cover": {
+    "cbr 1000pps 1514B": 0.0,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.0,
+    "cbr 100pps 590B": 0.0,
+    "cbr 100pps 60B": 0.0,
+    "cbr 10pps 1514B": 0.0,
+    "cbr 10pps 590B": 0.0,
+    "cbr 10pps 60B": 0.0,
+    "cbr 1pps 1514B": 0.0,
+    "cbr 1pps 590B": 0.0,
+    "cbr 1pps 60B": 0.0,
+    "replay x1": 0.0,
+    "replay x16": 0.0,
+    "replay x4": 0.0
+   },
+   "evasion_socket_by_attack": {
+    "gafgyt_combo": [
+     0,
+     150
+    ],
+    "gafgyt_junk": [
+     0,
+     150
+    ],
+    "gafgyt_scan": [
+     0,
+     150
+    ],
+    "gafgyt_tcp": [
+     0,
+     0
+    ],
+    "gafgyt_udp": [
+     0,
+     0
+    ],
+    "mirai_ack": [
+     0,
+     150
+    ],
+    "mirai_scan": [
+     0,
+     150
+    ],
+    "mirai_syn": [
+     0,
+     150
+    ],
+    "mirai_udp": [
+     0,
+     150
+    ],
+    "mirai_udpplain": [
+     0,
+     150
+    ]
+   },
+   "latency_ms_row": 0.6044578552246094
+  },
+  "MonoNN": {
+   "auc": 0.7981159485682394,
+   "fpr": 0.05224745631734856,
+   "tpr": 0.78849,
+   "tpr_at_1pct_testfpr": 0.75611,
+   "tpr_by": {
+    "gafgyt_combo": 1.0,
+    "gafgyt_junk": 0.9632,
+    "gafgyt_scan": 0.9401,
+    "gafgyt_tcp": 0.0,
+    "gafgyt_udp": 0.0,
+    "mirai_ack": 0.9999,
+    "mirai_scan": 0.9823,
+    "mirai_syn": 0.9999,
+    "mirai_udp": 0.9998,
+    "mirai_udpplain": 0.9997
+   },
+   "fit_s": 7.515331745147705,
+   "bytes": 64516,
+   "n_eval": 1500,
+   "n_eval_detected": 1187,
+   "evasion_other": 0.0,
+   "tpr_attacked_other": 0.7913333333333333,
+   "min_delta_other": 5.1140785217285156e-05,
+   "evasion_other_by_cover": {
+    "cbr 1000pps 1514B": 0.0,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.0,
+    "cbr 100pps 590B": 0.0,
+    "cbr 100pps 60B": 0.0,
+    "cbr 10pps 1514B": 0.0,
+    "cbr 10pps 590B": 0.0,
+    "cbr 10pps 60B": 0.0,
+    "cbr 1pps 1514B": 0.0,
+    "cbr 1pps 590B": 0.0,
+    "cbr 1pps 60B": 0.0,
+    "replay x1": 0.0,
+    "replay x16": 0.0,
+    "replay x4": 0.0
+   },
+   "evasion_other_by_attack": {
+    "gafgyt_combo": [
+     0,
+     150
+    ],
+    "gafgyt_junk": [
+     0,
+     144
+    ],
+    "gafgyt_scan": [
+     0,
+     147
+    ],
+    "gafgyt_tcp": [
+     0,
+     0
+    ],
+    "gafgyt_udp": [
+     0,
+     0
+    ],
+    "mirai_ack": [
+     0,
+     150
+    ],
+    "mirai_scan": [
+     0,
+     146
+    ],
+    "mirai_syn": [
+     0,
+     150
+    ],
+    "mirai_udp": [
+     0,
+     150
+    ],
+    "mirai_udpplain": [
+     0,
+     150
+    ]
+   },
+   "evasion_same": 0.0,
+   "tpr_attacked_same": 0.7913333333333333,
+   "min_delta_same": 1.1205673217773438e-05,
+   "evasion_same_by_cover": {
+    "cbr 1000pps 1514B": 0.0,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.0,
+    "cbr 100pps 590B": 0.0,
+    "cbr 100pps 60B": 0.0,
+    "cbr 10pps 1514B": 0.0,
+    "cbr 10pps 590B": 0.0,
+    "cbr 10pps 60B": 0.0,
+    "cbr 1pps 1514B": 0.0,
+    "cbr 1pps 590B": 0.0,
+    "cbr 1pps 60B": 0.0,
+    "replay x1": 0.0,
+    "replay x16": 0.0,
+    "replay x4": 0.0
+   },
+   "evasion_same_by_attack": {
+    "gafgyt_combo": [
+     0,
+     150
+    ],
+    "gafgyt_junk": [
+     0,
+     144
+    ],
+    "gafgyt_scan": [
+     0,
+     147
+    ],
+    "gafgyt_tcp": [
+     0,
+     0
+    ],
+    "gafgyt_udp": [
+     0,
+     0
+    ],
+    "mirai_ack": [
+     0,
+     150
+    ],
+    "mirai_scan": [
+     0,
+     146
+    ],
+    "mirai_syn": [
+     0,
+     150
+    ],
+    "mirai_udp": [
+     0,
+     150
+    ],
+    "mirai_udpplain": [
+     0,
+     150
+    ]
+   },
+   "evasion_socket": 0.0,
+   "tpr_attacked_socket": 0.7913333333333333,
+   "min_delta_socket": 0.00025403499603271484,
+   "evasion_socket_by_cover": {
+    "cbr 1000pps 1514B": 0.0,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.0,
+    "cbr 100pps 590B": 0.0,
+    "cbr 100pps 60B": 0.0,
+    "cbr 10pps 1514B": 0.0,
+    "cbr 10pps 590B": 0.0,
+    "cbr 10pps 60B": 0.0,
+    "cbr 1pps 1514B": 0.0,
+    "cbr 1pps 590B": 0.0,
+    "cbr 1pps 60B": 0.0,
+    "replay x1": 0.0,
+    "replay x16": 0.0,
+    "replay x4": 0.0
+   },
+   "evasion_socket_by_attack": {
+    "gafgyt_combo": [
+     0,
+     150
+    ],
+    "gafgyt_junk": [
+     0,
+     144
+    ],
+    "gafgyt_scan": [
+     0,
+     147
+    ],
+    "gafgyt_tcp": [
+     0,
+     0
+    ],
+    "gafgyt_udp": [
+     0,
+     0
+    ],
+    "mirai_ack": [
+     0,
+     150
+    ],
+    "mirai_scan": [
+     0,
+     146
+    ],
+    "mirai_syn": [
+     0,
+     150
+    ],
+    "mirai_udp": [
+     0,
+     150
+    ],
+    "mirai_udpplain": [
+     0,
+     150
+    ]
+   },
+   "latency_ms_row": 1.7146801948547363
+  },
+  "Hybrid": {
+   "auc": 0.9885776980208646,
+   "fpr": 0.055596101833168765,
+   "tpr": 0.79954,
+   "tpr_at_1pct_testfpr": 0.79804,
+   "tpr_by": {
+    "gafgyt_combo": 1.0,
+    "gafgyt_junk": 0.9999,
+    "gafgyt_scan": 0.9999,
+    "gafgyt_tcp": 0.0002,
+    "gafgyt_udp": 0.0003,
+    "mirai_ack": 0.9999,
+    "mirai_scan": 0.9954,
+    "mirai_syn": 1.0,
+    "mirai_udp": 0.9998,
+    "mirai_udpplain": 1.0
+   },
+   "fit_s": 22.896557092666626,
+   "bytes": 410450,
+   "certified_floor": 0.79804,
+   "n_eval": 1500,
+   "n_eval_detected": 1197,
+   "evasion_other": 0.001670843776106934,
+   "tpr_attacked_other": 0.7966666666666666,
+   "min_delta_other": -2.6111528873443604,
+   "evasion_other_by_cover": {
+    "cbr 1000pps 1514B": 0.0,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.0,
+    "cbr 100pps 590B": 0.0,
+    "cbr 100pps 60B": 0.0,
+    "cbr 10pps 1514B": 0.0,
+    "cbr 10pps 590B": 0.0,
+    "cbr 10pps 60B": 0.0,
+    "cbr 1pps 1514B": 0.0,
+    "cbr 1pps 590B": 0.0,
+    "cbr 1pps 60B": 0.0,
+    "replay x1": 0.001670843776106934,
+    "replay x16": 0.001670843776106934,
+    "replay x4": 0.001670843776106934
+   },
+   "evasion_other_by_attack": {
+    "gafgyt_combo": [
+     0,
+     150
+    ],
+    "gafgyt_junk": [
+     0,
+     150
+    ],
+    "gafgyt_scan": [
+     0,
+     150
+    ],
+    "gafgyt_tcp": [
+     0,
+     0
+    ],
+    "gafgyt_udp": [
+     0,
+     0
+    ],
+    "mirai_ack": [
+     0,
+     150
+    ],
+    "mirai_scan": [
+     2,
+     147
+    ],
+    "mirai_syn": [
+     0,
+     150
+    ],
+    "mirai_udp": [
+     0,
+     150
+    ],
+    "mirai_udpplain": [
+     0,
+     150
+    ]
+   },
+   "evasion_same": 0.001670843776106934,
+   "tpr_attacked_same": 0.7966666666666666,
+   "min_delta_same": -2.6111528873443604,
+   "evasion_same_by_cover": {
+    "cbr 1000pps 1514B": 0.0,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.0,
+    "cbr 100pps 590B": 0.0,
+    "cbr 100pps 60B": 0.0,
+    "cbr 10pps 1514B": 0.0,
+    "cbr 10pps 590B": 0.0,
+    "cbr 10pps 60B": 0.0,
+    "cbr 1pps 1514B": 0.0,
+    "cbr 1pps 590B": 0.001670843776106934,
+    "cbr 1pps 60B": 0.0,
+    "replay x1": 0.001670843776106934,
+    "replay x16": 0.001670843776106934,
+    "replay x4": 0.001670843776106934
+   },
+   "evasion_same_by_attack": {
+    "gafgyt_combo": [
+     0,
+     150
+    ],
+    "gafgyt_junk": [
+     0,
+     150
+    ],
+    "gafgyt_scan": [
+     0,
+     150
+    ],
+    "gafgyt_tcp": [
+     0,
+     0
+    ],
+    "gafgyt_udp": [
+     0,
+     0
+    ],
+    "mirai_ack": [
+     0,
+     150
+    ],
+    "mirai_scan": [
+     2,
+     147
+    ],
+    "mirai_syn": [
+     0,
+     150
+    ],
+    "mirai_udp": [
+     0,
+     150
+    ],
+    "mirai_udpplain": [
+     0,
+     150
+    ]
+   },
+   "evasion_socket": 0.001670843776106934,
+   "tpr_attacked_socket": 0.7966666666666666,
+   "min_delta_socket": -2.6111528873443604,
+   "evasion_socket_by_cover": {
+    "cbr 1000pps 1514B": 0.0,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.0,
+    "cbr 100pps 590B": 0.0,
+    "cbr 100pps 60B": 0.0,
+    "cbr 10pps 1514B": 0.0,
+    "cbr 10pps 590B": 0.0,
+    "cbr 10pps 60B": 0.0,
+    "cbr 1pps 1514B": 0.0,
+    "cbr 1pps 590B": 0.001670843776106934,
+    "cbr 1pps 60B": 0.0,
+    "replay x1": 0.001670843776106934,
+    "replay x16": 0.001670843776106934,
+    "replay x4": 0.001670843776106934
+   },
+   "evasion_socket_by_attack": {
+    "gafgyt_combo": [
+     0,
+     150
+    ],
+    "gafgyt_junk": [
+     0,
+     150
+    ],
+    "gafgyt_scan": [
+     0,
+     150
+    ],
+    "gafgyt_tcp": [
+     0,
+     0
+    ],
+    "gafgyt_udp": [
+     0,
+     0
+    ],
+    "mirai_ack": [
+     0,
+     150
+    ],
+    "mirai_scan": [
+     2,
+     147
+    ],
+    "mirai_syn": [
+     0,
+     150
+    ],
+    "mirai_udp": [
+     0,
+     150
+    ],
+    "mirai_udpplain": [
+     0,
+     150
+    ]
+   },
+   "latency_ms_row": 1.6951489448547363
+  },
+  "Hybrid-Adv": {
+   "auc": 0.988657741381531,
+   "fpr": 0.05533851371656721,
+   "tpr": 0.79953,
+   "tpr_at_1pct_testfpr": 0.79804,
+   "tpr_by": {
+    "gafgyt_combo": 1.0,
+    "gafgyt_junk": 0.9994,
+    "gafgyt_scan": 0.9993,
+    "gafgyt_tcp": 0.0002,
+    "gafgyt_udp": 0.0,
+    "mirai_ack": 0.9999,
+    "mirai_scan": 0.9969,
+    "mirai_syn": 0.9999,
+    "mirai_udp": 0.9998,
+    "mirai_udpplain": 0.9999
+   },
+   "fit_s": 52.88252353668213,
+   "bytes": 714099,
+   "certified_floor": 0.79804,
+   "n_eval": 1500,
+   "n_eval_detected": 1199,
+   "evasion_other": 0.0,
+   "tpr_attacked_other": 0.7993333333333333,
+   "min_delta_other": -0.42948460578918457,
+   "evasion_other_by_cover": {
+    "cbr 1000pps 1514B": 0.0,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.0,
+    "cbr 100pps 590B": 0.0,
+    "cbr 100pps 60B": 0.0,
+    "cbr 10pps 1514B": 0.0,
+    "cbr 10pps 590B": 0.0,
+    "cbr 10pps 60B": 0.0,
+    "cbr 1pps 1514B": 0.0,
+    "cbr 1pps 590B": 0.0,
+    "cbr 1pps 60B": 0.0,
+    "replay x1": 0.0,
+    "replay x16": 0.0,
+    "replay x4": 0.0
+   },
+   "evasion_other_by_attack": {
+    "gafgyt_combo": [
+     0,
+     150
+    ],
+    "gafgyt_junk": [
+     0,
+     150
+    ],
+    "gafgyt_scan": [
+     0,
+     150
+    ],
+    "gafgyt_tcp": [
+     0,
+     0
+    ],
+    "gafgyt_udp": [
+     0,
+     0
+    ],
+    "mirai_ack": [
+     0,
+     150
+    ],
+    "mirai_scan": [
+     0,
+     149
+    ],
+    "mirai_syn": [
+     0,
+     150
+    ],
+    "mirai_udp": [
+     0,
+     150
+    ],
+    "mirai_udpplain": [
+     0,
+     150
+    ]
+   },
+   "evasion_same": 0.0,
+   "tpr_attacked_same": 0.7993333333333333,
+   "min_delta_same": -0.6842939853668213,
+   "evasion_same_by_cover": {
+    "cbr 1000pps 1514B": 0.0,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.0,
+    "cbr 100pps 590B": 0.0,
+    "cbr 100pps 60B": 0.0,
+    "cbr 10pps 1514B": 0.0,
+    "cbr 10pps 590B": 0.0,
+    "cbr 10pps 60B": 0.0,
+    "cbr 1pps 1514B": 0.0,
+    "cbr 1pps 590B": 0.0,
+    "cbr 1pps 60B": 0.0,
+    "replay x1": 0.0,
+    "replay x16": 0.0,
+    "replay x4": 0.0
+   },
+   "evasion_same_by_attack": {
+    "gafgyt_combo": [
+     0,
+     150
+    ],
+    "gafgyt_junk": [
+     0,
+     150
+    ],
+    "gafgyt_scan": [
+     0,
+     150
+    ],
+    "gafgyt_tcp": [
+     0,
+     0
+    ],
+    "gafgyt_udp": [
+     0,
+     0
+    ],
+    "mirai_ack": [
+     0,
+     150
+    ],
+    "mirai_scan": [
+     0,
+     149
+    ],
+    "mirai_syn": [
+     0,
+     150
+    ],
+    "mirai_udp": [
+     0,
+     150
+    ],
+    "mirai_udpplain": [
+     0,
+     150
+    ]
+   },
+   "evasion_socket": 0.003336113427856547,
+   "tpr_attacked_socket": 0.7966666666666666,
+   "min_delta_socket": -1.7303789854049683,
+   "evasion_socket_by_cover": {
+    "cbr 1000pps 1514B": 0.0,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.0,
+    "cbr 100pps 590B": 0.0,
+    "cbr 100pps 60B": 0.0,
+    "cbr 10pps 1514B": 0.0,
+    "cbr 10pps 590B": 0.0,
+    "cbr 10pps 60B": 0.0,
+    "cbr 1pps 1514B": 0.0,
+    "cbr 1pps 590B": 0.003336113427856547,
+    "cbr 1pps 60B": 0.0,
+    "replay x1": 0.003336113427856547,
+    "replay x16": 0.003336113427856547,
+    "replay x4": 0.003336113427856547
+   },
+   "evasion_socket_by_attack": {
+    "gafgyt_combo": [
+     0,
+     150
+    ],
+    "gafgyt_junk": [
+     0,
+     150
+    ],
+    "gafgyt_scan": [
+     0,
+     150
+    ],
+    "gafgyt_tcp": [
+     0,
+     0
+    ],
+    "gafgyt_udp": [
+     0,
+     0
+    ],
+    "mirai_ack": [
+     0,
+     150
+    ],
+    "mirai_scan": [
+     4,
+     149
+    ],
+    "mirai_syn": [
+     0,
+     150
+    ],
+    "mirai_udp": [
+     0,
+     150
+    ],
+    "mirai_udpplain": [
+     0,
+     150
+    ]
+   },
+   "latency_ms_row": 1.5153694152832031
+  },
+  "AE-Benign": {
+   "auc": 0.999195291718542,
+   "fpr": 0.004894174215429528,
+   "tpr": 0.99989,
+   "tpr_at_1pct_testfpr": 0.9999,
+   "tpr_by": {
+    "gafgyt_combo": 1.0,
+    "gafgyt_junk": 0.9996,
+    "gafgyt_scan": 0.9999,
+    "gafgyt_tcp": 1.0,
+    "gafgyt_udp": 0.9995,
+    "mirai_ack": 1.0,
+    "mirai_scan": 1.0,
+    "mirai_syn": 0.9999,
+    "mirai_udp": 1.0,
+    "mirai_udpplain": 1.0
+   },
+   "fit_s": 5.056548595428467,
+   "bytes": 145508,
+   "n_eval": 1500,
+   "n_eval_detected": 1500,
+   "evasion_other": 0.0,
+   "tpr_attacked_other": 1.0,
+   "min_delta_other": -0.24291324615478516,
+   "evasion_other_by_cover": {
+    "cbr 1000pps 1514B": 0.0,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.0,
+    "cbr 100pps 590B": 0.0,
+    "cbr 100pps 60B": 0.0,
+    "cbr 10pps 1514B": 0.0,
+    "cbr 10pps 590B": 0.0,
+    "cbr 10pps 60B": 0.0,
+    "cbr 1pps 1514B": 0.0,
+    "cbr 1pps 590B": 0.0,
+    "cbr 1pps 60B": 0.0,
+    "replay x1": 0.0,
+    "replay x16": 0.0,
+    "replay x4": 0.0
+   },
+   "evasion_other_by_attack": {
+    "gafgyt_combo": [
+     0,
+     150
+    ],
+    "gafgyt_junk": [
+     0,
+     150
+    ],
+    "gafgyt_scan": [
+     0,
+     150
+    ],
+    "gafgyt_tcp": [
+     0,
+     150
+    ],
+    "gafgyt_udp": [
+     0,
+     150
+    ],
+    "mirai_ack": [
+     0,
+     150
+    ],
+    "mirai_scan": [
+     0,
+     150
+    ],
+    "mirai_syn": [
+     0,
+     150
+    ],
+    "mirai_udp": [
+     0,
+     150
+    ],
+    "mirai_udpplain": [
+     0,
+     150
+    ]
+   },
+   "evasion_same": 0.0,
+   "tpr_attacked_same": 1.0,
+   "min_delta_same": -0.23547744750976562,
+   "evasion_same_by_cover": {
+    "cbr 1000pps 1514B": 0.0,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.0,
+    "cbr 100pps 590B": 0.0,
+    "cbr 100pps 60B": 0.0,
+    "cbr 10pps 1514B": 0.0,
+    "cbr 10pps 590B": 0.0,
+    "cbr 10pps 60B": 0.0,
+    "cbr 1pps 1514B": 0.0,
+    "cbr 1pps 590B": 0.0,
+    "cbr 1pps 60B": 0.0,
+    "replay x1": 0.0,
+    "replay x16": 0.0,
+    "replay x4": 0.0
+   },
+   "evasion_same_by_attack": {
+    "gafgyt_combo": [
+     0,
+     150
+    ],
+    "gafgyt_junk": [
+     0,
+     150
+    ],
+    "gafgyt_scan": [
+     0,
+     150
+    ],
+    "gafgyt_tcp": [
+     0,
+     150
+    ],
+    "gafgyt_udp": [
+     0,
+     150
+    ],
+    "mirai_ack": [
+     0,
+     150
+    ],
+    "mirai_scan": [
+     0,
+     150
+    ],
+    "mirai_syn": [
+     0,
+     150
+    ],
+    "mirai_udp": [
+     0,
+     150
+    ],
+    "mirai_udpplain": [
+     0,
+     150
+    ]
+   },
+   "evasion_socket": 0.0,
+   "tpr_attacked_socket": 1.0,
+   "min_delta_socket": -0.2228527069091797,
+   "evasion_socket_by_cover": {
+    "cbr 1000pps 1514B": 0.0,
+    "cbr 1000pps 590B": 0.0,
+    "cbr 1000pps 60B": 0.0,
+    "cbr 100pps 1514B": 0.0,
+    "cbr 100pps 590B": 0.0,
+    "cbr 100pps 60B": 0.0,
+    "cbr 10pps 1514B": 0.0,
+    "cbr 10pps 590B": 0.0,
+    "cbr 10pps 60B": 0.0,
+    "cbr 1pps 1514B": 0.0,
+    "cbr 1pps 590B": 0.0,
+    "cbr 1pps 60B": 0.0,
+    "replay x1": 0.0,
+    "replay x16": 0.0,
+    "replay x4": 0.0
+   },
+   "evasion_socket_by_attack": {
+    "gafgyt_combo": [
+     0,
+     150
+    ],
+    "gafgyt_junk": [
+     0,
+     150
+    ],
+    "gafgyt_scan": [
+     0,
+     150
+    ],
+    "gafgyt_tcp": [
+     0,
+     150
+    ],
+    "gafgyt_udp": [
+     0,
+     150
+    ],
+    "mirai_ack": [
+     0,
+     150
+    ],
+    "mirai_scan": [
+     0,
+     150
+    ],
+    "mirai_syn": [
+     0,
+     150
+    ],
+    "mirai_udp": [
+     0,
+     150
+    ],
+    "mirai_udpplain": [
+     0,
+     150
+    ]
+   },
+   "latency_ms_row": 0.9046721458435059
+  }
+ },
+ "bound": {
+  "gafgyt_combo": 1.0,
+  "gafgyt_junk": 1.0,
+  "gafgyt_scan": 1.0,
+  "gafgyt_tcp": 0.0,
+  "gafgyt_udp": 0.0,
+  "mirai_ack": 1.0,
+  "mirai_scan": 1.0,
+  "mirai_syn": 1.0,
+  "mirai_udp": 1.0,
+  "mirai_udpplain": 1.0
+ },
+ "bound_all": 0.8
+}

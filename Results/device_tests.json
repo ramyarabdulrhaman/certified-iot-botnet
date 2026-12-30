@@ -1,0 +1,58 @@
+{
+ "MonoXGB - XGB-Full": {
+  "mean": 5.360493666666667,
+  "without_samsung": -1.3750001250000001,
+  "wins": 7,
+  "losses": 2,
+  "wilcoxon": 0.16015625,
+  "signflip": 0.515625
+ },
+ "Hybrid - XGB-Full": {
+  "mean": 7.5629628888888885,
+  "without_samsung": 1.097222125,
+  "wins": 7,
+  "losses": 0,
+  "wilcoxon": 0.015625,
+  "signflip": 0.015625
+ },
+ "Hybrid-Adv - XGB-Full": {
+  "mean": 10.525925777777777,
+  "without_samsung": 4.430555375,
+  "wins": 8,
+  "losses": 1,
+  "wilcoxon": 0.0390625,
+  "signflip": 0.06640625
+ },
+ "Hybrid-Adv - XGB-AdvTrain": {
+  "mean": 4.286419666666666,
+  "without_samsung": 0.9555555,
+  "wins": 4,
+  "losses": 2,
+  "wilcoxon": 0.4375,
+  "signflip": 0.40625
+ },
+ "Hybrid-Adv - AE-Benign": {
+  "mean": -3.7283951111111113,
+  "without_samsung": -4.188889,
+  "wins": 2,
+  "losses": 6,
+  "wilcoxon": 0.0703125,
+  "signflip": 0.078125
+ },
+ "Hybrid - MonoXGB": {
+  "mean": 2.202469111111111,
+  "without_samsung": 2.47222225,
+  "wins": 3,
+  "losses": 1,
+  "wilcoxon": 0.625,
+  "signflip": 0.625
+ },
+ "MonoXGB - XGB-AdvTrain": {
+  "mean": -0.8790122222222219,
+  "without_samsung": -4.849999875,
+  "wins": 4,
+  "losses": 4,
+  "wilcoxon": 0.921875,
+  "signflip": 0.875
+ }
+}
